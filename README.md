@@ -9,7 +9,7 @@
 
 #### 눈여겨볼 프로젝트
 
-**[스팟용접 조건 자동조회](https://github.com/5Team-spot-welding/spot_welding_v3)** — 기업 연계 프로젝트 · 아진산업
+**[스팟용접 조건 자동조회](https://github.com/Racoon7828/spot_welding_public)** — 기업 연계 프로젝트 · 아진산업
 IGES 도면 파일 하나로 판넬조합·재질·용접조건을 자동으로 채워주는 프로그램. CATIA 없이 도면만으로 3D 형상을 분석하고, 확인 안 된 조건은 임의로 채우지 않고 "검토 필요"로 표시합니다.
 `Python` `pywebview` `OpenCascade` `PaddleOCR`
 
